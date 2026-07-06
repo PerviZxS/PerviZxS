@@ -10,7 +10,7 @@ Cybersecurity & DevSecOps background with a strong focus on system architecture 
 ### 🧭 What I work on
 
 - ⚖️ **Secure development** 
-- 🏗️ **Secure system architecture** 
+- 🏗️ **System architecture** 
 
 🧰 Stack <br>
 
