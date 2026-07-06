@@ -9,7 +9,7 @@ Cybersecurity & DevSecOps background with a strong focus on system architecture 
 
 ### 🧭 What I work on
 
-- ⚖️ **Regulatory engineering** 
+- ⚖️ **Secure development** 
 - 🏗️ **Secure system architecture** 
 
 🧰 Stack <br>
