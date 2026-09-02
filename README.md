@@ -9,7 +9,7 @@
 🥷 AI Systems Researcher &amp; Engineer  
 Cybersecurity &amp; DevSecOps background with a strong focus on system architecture and machine learning.  
 
-🔬 Research Assistant at Tallinn University of Technology (TalTech), working on system engineering for AI systems. I work across the full lifecycle of AI-based systems, from data management and model development to deployment and maintenance, with a focus on how these systems are governed: implementing explainability, transparency, and trust in practical AI, and designing testing and verification methods that ensure reliability and robustness in production. I also work on improving traceability and monitoring of model behavior through structured engineering practices that support continuous validation and controlled system evolution.
+🔬 Early Stage Researcher at Tallinn University of Technology (TalTech), working on system engineering for AI systems. I work across the full lifecycle of AI-based systems, from data management and model development to deployment and maintenance, with a focus on how these systems are governed: implementing explainability, transparency, and trust in practical AI, and designing testing and verification methods that ensure reliability and robustness in production. I also work on improving traceability and monitoring of model behavior through structured engineering practices that support continuous validation and controlled system evolution.
 
 🔭 &nbsp;I'm currently working on **Software Engineering for AI-Based Systems**  
 🌱 &nbsp;I'm currently learning **Machine Learning**  
@@ -55,18 +55,5 @@ Cybersecurity &amp; DevSecOps background with a strong focus on system architect
 <p align="left">
   <a href="https://www.linkedin.com/in/perviz-salmanov/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PerviZxS&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
-
-### 💭 Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
-</p>
-
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/PerviZxS">PerviZxS</a></i></p>
