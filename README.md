@@ -6,7 +6,7 @@
 
 ### 🚀 About Me
 
-🥷 AI Systems Researcher &amp; Engineer  
+🥷 AI Security Researcher &amp; Engineer  
 Cybersecurity &amp; DevSecOps background with a strong focus on system architecture and machine learning.  
 
 🔬 Early Stage Researcher at Tallinn University of Technology (TalTech), working on system engineering for AI systems. I work across the full lifecycle of AI-based systems, from data management and model development to deployment and maintenance, with a focus on how these systems are governed: implementing explainability, transparency, and trust in practical AI, and designing testing and verification methods that ensure reliability and robustness in production. I also work on improving traceability and monitoring of model behavior through structured engineering practices that support continuous validation and controlled system evolution.
